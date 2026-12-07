@@ -33,7 +33,7 @@ task:
   sample_rate: 1
 
 dataset:
-  num_workers: 2
+  num_workers: 12
   max_tokens: 15000
   skip_invalid_size_inputs_valid_test: true
   required_batch_size_multiple: 1
@@ -71,7 +71,7 @@ model:
   encoder_embed_dim: 768
   codebook_size: 256
   mask_prob: 0.8
-  mask_length: 3
+  mask_length: 5
   require_same_masks: true
   mask_dropout: 0
   channels_embed_dim: 384

@@ -4,8 +4,8 @@
 #SBATCH --cpus-per-task=12
 #SBATCH --ntasks=1
 #SBATCH --time=10:00:00
-#SBATCH --output=/hpchome/baptiste26/my_code/SHuBERT/logs/adapting_shubert_%x.out
-#SBATCH --error=/hpchome/baptiste26/my_code/SHuBERT/logs/adapting_shubert_%x.err
+#SBATCH --output=/hpchome/baptiste26/my_code/SHuBERT/logs/adapting_shubert_%j.out
+#SBATCH --error=/hpchome/baptiste26/my_code/SHuBERT/logs/adapting_shubert_%j.err
 
 source ~/.bashrc
 conda activate shubert_train_env

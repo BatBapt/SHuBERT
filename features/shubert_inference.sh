@@ -40,7 +40,7 @@ python shubert_inference.py \\
     --csv_path $DATA_PATH/shubert_inputs.csv \\
     --checkpoint_path /hpchome/baptiste26/models_weights/shubert_weights/checkpoint_836_400000.pt \\
     --output_dir $DATA_PATH/shubert_outputs \\
-    --batch_size 1000
+    --batch_size 3000
 
 EOL
     sbatch tempGr_slurm_script_$i.sh

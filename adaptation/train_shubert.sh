@@ -10,7 +10,8 @@
 source ~/.bashrc
 conda activate shubert_train_env
 
-RUN_DIR=$1
+CONFIG=$1
+RUN_DIR=$2
 
 ulimit -n 65535
 export NCCL_TIMEOUT=1200
@@ -18,7 +19,7 @@ export WORLD_SIZE=${SLURM_NTASKS:-1}
 
 REPO=/hpchome/baptiste26/my_code/SHuBERT
 CONFIG_DIR=$REPO/fairseq/examples/shubert/config
-CONFIG_NAME=isl_adapt
+CONFIG_NAME=$CONFIG
 LOG_DIR=$REPO/$RUN_DIR
 
 mkdir -p $LOG_DIR

@@ -24,7 +24,9 @@ for i in {0..0}; do
     cat >tempGr_slurm_script_$i.sh <<EOL
 #!/bin/bash
 #SBATCH --job-name=shubert_inference
-#SBATCH --partition=gpu-1xA100
+#SBATCH --partition=gpu-2xA100
+#SBATCH --gres=gpu:1
+#SBATCH --cpus-per-task=20
 #SBATCH --output=/hpchome/baptiste26/my_code/SHuBERT/logs/slurm_shubert_inference_%x.out
 #SBATCH --error=/hpchome/baptiste26/my_code/SHuBERT/logs/slurm_shubert_inference_%x.err
 #SBATCH --time=01:00:00

@@ -34,7 +34,9 @@ for i in {0..0}; do
     cat >temp_slurm_script_$i.sh <<EOL
 #!/bin/bash
 #SBATCH --job-name=face_features_$i
-#SBATCH --partition=gpu-1xA100
+#SBATCH --partition=gpu-2xA100
+#SBATCH --gres=gpu:1
+#SBATCH --cpus-per-task=20
 #SBATCH --output=/hpchome/baptiste26/my_code/SHuBERT/logs/slurm_face_features_%x.out
 #SBATCH --error=/hpchome/baptiste26/my_code/SHuBERT/logs/slurm_face_features_%x.err
 #SBATCH --time=03:00:00

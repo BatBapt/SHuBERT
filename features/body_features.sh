@@ -15,7 +15,7 @@ case "$MODE" in
         MAIN_PATH=/hpchome/baptiste26/data/RUV/L1_signers/body_features
         FILE_LIST=/hpchome/baptiste26/data/RUV/L1_signers/body_features/body_features.list
         N_JOBS=50
-        BATCH_SIZE=2
+        BATCH_SIZE=8
         ;;
     ITM)
         POSE_PATH=/hpchome/baptiste26/data/signwiki/itm_shubert/mediapipe

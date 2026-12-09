@@ -13,7 +13,7 @@ case "$MODE" in
     L1)
         INPUT_DIR=/hpchome/baptiste26/data/RUV/L1_signers/original
         MAIN_PATH=/hpchome/baptiste26/data/RUV/L1_signers/cropped
-        EXT=mxf
+        EXT=mp4
         N_JOBS=50
         BATCH_SIZE=8
         ;;

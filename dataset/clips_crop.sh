@@ -15,7 +15,7 @@ case "$MODE" in
         MAIN_PATH=/hpchome/baptiste26/data/RUV/L1_signers/cropped
         EXT=mxf
         N_JOBS=50
-        BATCH_SIZE=2
+        BATCH_SIZE=8
         ;;
     *)
         echo "Usage: $0 {news|L1}"

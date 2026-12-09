@@ -13,7 +13,7 @@ case "$MODE" in
         INPUT_DIR=/hpchome/baptiste26/data/RUV/L1_signers/cropped
         MAIN_PATH=/hpchome/baptiste26/data/RUV/L1_signers/mediapipe
         N_JOBS=50
-        BATCH_SIZE=2
+        BATCH_SIZE=8
         ;;
     ITM)
         INPUT_DIR=/hpchome/baptiste26/data/signwiki/itm_signwiki/videos/

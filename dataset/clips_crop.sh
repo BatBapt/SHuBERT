@@ -32,7 +32,7 @@ for i in $(seq 0 $((N_JOBS - 1))); do
     cat >temp_slurm_script_$i.sh <<EOL
 #!/bin/bash
 #SBATCH --job-name=crop_${MODE}_$i
-#SBATCH --partition=48cpu_192mem
+#SBATCH --partition=64cpu_256mem
 #SBATCH --cpus-per-task=24
 #SBATCH --output=/hpchome/baptiste26/my_code/SHuBERT/logs/slurm_crops_%x.out
 #SBATCH --error=/hpchome/baptiste26/my_code/SHuBERT/logs/slurm_crops_%x.err
